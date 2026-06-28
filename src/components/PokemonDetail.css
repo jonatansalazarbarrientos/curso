@@ -1,0 +1,153 @@
+.detail-container {
+  padding: 32px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.detail-back {
+  align-self: flex-start;
+  font-size: 16px;
+  color: var(--accent);
+  text-decoration: none;
+  margin-bottom: 16px;
+}
+
+.detail-back:hover {
+  text-decoration: underline;
+}
+
+.detail-card {
+  background: var(--code-bg);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 32px;
+  max-width: 480px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.detail-id {
+  font-family: var(--mono);
+  font-size: 14px;
+  color: var(--text);
+  align-self: flex-start;
+}
+
+.detail-sprite {
+  width: 160px;
+  height: 160px;
+  image-rendering: pixelated;
+}
+
+.detail-name {
+  font-size: 28px;
+  font-weight: 600;
+  margin: 0;
+  color: var(--text-h);
+}
+
+.detail-types {
+  display: flex;
+  gap: 8px;
+}
+
+.detail-type {
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 500;
+  text-transform: uppercase;
+  color: #fff;
+}
+
+.detail-measures {
+  display: flex;
+  gap: 32px;
+  margin-top: 8px;
+}
+
+.detail-measure {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.detail-measure-label {
+  font-size: 12px;
+  color: var(--text);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.detail-measure-value {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--text-h);
+}
+
+.detail-stats {
+  width: 100%;
+  margin-top: 8px;
+}
+
+.detail-stats-title {
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0 0 12px;
+  color: var(--text-h);
+  text-align: left;
+}
+
+.detail-stat-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.detail-stat-label {
+  width: 72px;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text);
+  text-align: right;
+}
+
+.detail-stat-value {
+  width: 32px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-h);
+  text-align: right;
+  font-family: var(--mono);
+}
+
+.detail-stat-bar {
+  flex: 1;
+  height: 8px;
+  background: var(--border);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.detail-stat-fill {
+  height: 100%;
+  background: var(--accent);
+  border-radius: 4px;
+  transition: width 0.3s ease;
+}
+
+.detail-status {
+  padding: 48px 24px;
+  font-size: 18px;
+  color: var(--text);
+}
+
+.detail-error {
+  color: #e74c3c;
+}

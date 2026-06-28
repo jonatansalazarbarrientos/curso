@@ -1,0 +1,47 @@
+.button-example-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.button-example {
+  padding: 10px 20px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s, box-shadow 0.2s;
+}
+
+.button-example:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.button-example--primary {
+  background: #3b82f6;
+  color: #fff;
+  border-color: #3b82f6;
+}
+
+.button-example--primary:hover:not(:disabled) {
+  background: #2563eb;
+  box-shadow: var(--shadow);
+}
+
+.button-example--secondary {
+  background: transparent;
+  color: var(--text);
+}
+
+.button-example--secondary:hover:not(:disabled) {
+  background: var(--code-bg);
+  box-shadow: var(--shadow);
+}
+
+.button-example-count {
+  font-family: var(--mono);
+  font-size: 13px;
+  color: var(--text);
+}

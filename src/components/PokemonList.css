@@ -1,0 +1,16 @@
+.pokemon-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: 16px;
+  padding: 32px 24px;
+}
+
+.pokemon-status {
+  padding: 48px 24px;
+  font-size: 18px;
+  color: var(--text);
+}
+
+.pokemon-error {
+  color: #e74c3c;
+}
